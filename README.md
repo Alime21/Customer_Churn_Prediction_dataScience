@@ -7,7 +7,7 @@ End-to-end Data Science project analyzing customer behavior and predicting churn
 ## Live Interactive Presentation
 This project is not just code; it is a full data story. I have compiled the entire analysis, visualizations, and model interpretations into a professional HTML dashboard.
 
-**[CLICK HERE TO VIEW THE FULL PROJECT REPORT (HTML)](https://alime21.github.io/Customer_Churn_Prediction_dataScience/)** 
+**[https://alime21.github.io/Customer_Churn_Prediction_dataScience/]** 
 
 ---
 
